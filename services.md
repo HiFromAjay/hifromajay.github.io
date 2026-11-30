@@ -3,7 +3,7 @@
 ***
 
 #### 🤠 Program Committee Member:
-- <b>MSR</b>: International Conference on Mining Software Repositories (Technical track) - 2021, 2022, 2024, 2025, 2026
+- <b>MSR</b>: International Conference on Mining Software Repositories (Technical track) - 2021, 2022, 2024, 2025, 2026, 2027
 - <b>ICSME</b>: International Conference on Software Maintenance and Evolution (Technical track) - 2024, 2025, 2026 
 - <b>EASE</b>: International Conference on Evaluation and Assessment in Software Engineering (EASE) (Research track) - 2026
 - <b>SANER</b>: International Conference on Software Analysis, Evolution and Reengineering (ERA or Tool track) - 2021, 2022, 2024
@@ -17,7 +17,7 @@
 #### 🤠 Reviewer:
 - <b>TSE</b>: IEEE Transactions on Software Engineering - 2020, 2021, 2022, 2024, 2025
 - <b>TOSEM</b>: ACM Transactions on Software Engineering and Methodology - 2025, 2026
-- <b>EMSE</b>: Empirical Software Engineering - 2021, 2022
+- <b>EMSE</b>: Empirical Software Engineering - 2021, 2022, 2026
 - <b>JSPE</b>: Journal of Software: Practice and Experience - 2020
 
 

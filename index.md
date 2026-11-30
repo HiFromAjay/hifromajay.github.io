@@ -13,7 +13,7 @@ Before pursuing graduate studies, I spent over five years in the software indust
  <b>Research:</b> I lead the <a href="stamlab.html">Software Testing and Maintenance</a> (STAM) Lab, where our research focuses on mining large-scale software repositories to uncover real-world issues in software quality, reliability, and maintainability, and on developing innovative tools and techniques to address these challenges. Please check the selected publications below or our full list of <a href="publications.html">publications</a> to know more about our research.
 <br>
 
-<br><b>MigrateLib: A Tool for End-to-End Python Library Migration</b> [<a href="papers/emse2026.pdf" target="_blank">Paper</a>]. Mohayeminul Islam, Ajay Kumar Jha, May Mahmoud, and Sarah Nadi. <I>Empirical Software Engineering (EMSE)</I>, 2026.
+<br><b>MigrateLib: A Tool for End-to-End Python Library Migration</b> [<a href="papers/emse2026.pdf" target="_blank">Paper</a>]. Mohayeminul Islam, Ajay Kumar Jha, May Mahmoud, and Sarah Nadi. <I>Empirical Software Engineering (EMSE)</I>, 32(2), 56, 2027.
 <br>
 
 <br><b>Developer vs. DSpot vs. ChatGPT: A Comparative Study of JUnit Test Amplification</b> [<a href="papers/icst2026.pdf" target="_blank">Paper</a>]. David Owuor and Ajay Kumar Jha. In <I>19th IEEE International Conference on Software Testing, Verification and Validation (ICST)</I>, pp. 256-260, 2026. SVE Track

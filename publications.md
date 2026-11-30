@@ -1,7 +1,7 @@
 
 ### [Team](stamlab.md) &nbsp;&nbsp;🌴&nbsp;&nbsp; [Publication](publications.md) &nbsp;&nbsp;🌴&nbsp;&nbsp; [Service](services.md) &nbsp;&nbsp;🌴&nbsp;&nbsp; [Teaching](teaching.md)
 ***
-<b>MigrateLib: A Tool for End-to-End Python Library Migration</b> [<a href="papers/emse2026.pdf" target="_blank">Paper</a>]. Mohayeminul Islam, Ajay Kumar Jha, May Mahmoud, and Sarah Nadi. <I>Empirical Software Engineering (EMSE)</I>, 2026.
+<b>MigrateLib: A Tool for End-to-End Python Library Migration</b> [<a href="papers/emse2026.pdf" target="_blank">Paper</a>]. Mohayeminul Islam, Ajay Kumar Jha, May Mahmoud, and Sarah Nadi. <I>Empirical Software Engineering (EMSE)</I>, 32(2), 56, 2027.
 
 <b>Developer vs. DSpot vs. ChatGPT: A Comparative Study of JUnit Test Amplification</b> [<a href="papers/icst2026.pdf" target="_blank">Paper</a>]. David Owuor and Ajay Kumar Jha. In <I>19th IEEE International Conference on Software Testing, Verification and Validation (ICST)</I>, pp. 256-260, 2026. SVE Track 
 
